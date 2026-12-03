@@ -7,8 +7,12 @@
 <p align="center"><i>I build people systems that work.</i></p>
 
 <p align="center">
-With 11+ years in HR &amp; GA, I help companies grow their teams, structure their organizations,<br>
-and turn HR policy into real change, using industrial psychology and NLP.
+I build people systems that work. With 11+ years in HR & GA, I help companies grow their teams, structure their organizations, and turn HR policy into real change, using industrial psychology and NLP.
+
+- 🌏 Based in Surabaya, Indonesia
+- 💼 HR Business Partner · Talent Acquisition · Organization People Development
+- 🎓 Master's in Industrial & Organizational Psychology
+- 📫 Reach me at hello.tiaoktav@gmail.com
 </p>
 
 ---
@@ -25,29 +29,6 @@ and turn HR policy into real change, using industrial psychology and NLP.
 - Reduced HR operational costs by **15%** through SOPs, organizational structures, workload assessments, and job-responsibility matrices
 - Led a team of **8 HRGA professionals** supporting **100+ employees**
 - Supported a manufacturing company's growth from **30 to 250 employees** as HR Business Partner
-
-- ## 📜 Certifications
-
-**🏛️ National Professional Certification (BNSP)**
-- 🥇 **Certified HR Manager** · BNSP · 2025
-- 🥇 **Certified Instructor** · BNSP Jakarta · 2023
-
-**🎯 Practitioner Certifications**
-- ✅ **Certified Practitioner KPI** · MUI Academy HRCI · 2026
-- ✅ **Certified Practitioner NLP** · LKP & LPK Transformasi Indonesia · 2025
-
-**📚 Professional Programs**
-- ✅ **Strategic High Performance Organization** · Media SDM Indonesia Surabaya · 2025
-- ✅ **Certified HR Management Professional** · Media SDM Indonesia Surabaya · 2024
-- ✅ **Presentation Mastery** · Toastmaster International · 2024
-- ✅ **HR Budgeting** · Pelita Keadilan Surabaya · 2024
-
-## 🎓 Education
-
-- Master's in Industrial & Organizational Psychology, Universitas 17 Agustus 1945 Surabaya
-- Bachelor's in Human Resource Management, STIESIA
-- Diploma in Office Management & Supervision, Politeknik LP3I
-
 
 ## 🧰 Tools & Tech Stack
 
