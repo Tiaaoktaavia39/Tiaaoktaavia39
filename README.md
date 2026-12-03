@@ -9,7 +9,7 @@
 <p align="center">
 I build people systems that work. With 11+ years in HR & GA, I help companies grow their teams, structure their organizations, and turn HR policy into real change, using industrial psychology and NLP.
 
-- 🌏 Based in Surabaya, Indonesia
+- 🌏 Based in Surabaya, Indonesia - Open to Remote
 - 💼 HR Business Partner · Talent Acquisition · Organization People Development
 - 🎓 Master's in Industrial & Organizational Psychology
 - 📫 Reach me at hello.tiaoktav@gmail.com
