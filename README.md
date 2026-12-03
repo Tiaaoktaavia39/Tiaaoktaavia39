@@ -1,11 +1,8 @@
-Here are some ideas to get you started:
 # Hi, I'm Tia Oktavia 👋
 
 **HR Business Partner · Talent Acquisition · Organization Development · NLP**
 
 I build people systems that work. With 11+ years in HR & GA, I help companies grow their teams, structure their organizations, and turn HR policy into real change, using industrial psychology and NLP.
-
-🌐 **Portfolio:** [tiaaoktaavia39.github.io/portofolio](https://tiaaoktaavia39.github.io/portofolio/)
 
 ## What I do
 
